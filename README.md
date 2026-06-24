@@ -7,7 +7,7 @@ Ask questions about medical documents in **Hindi or English** and get accurate a
 Rural doctors and patients in India struggle with complex English medical reports. This tool bridges that gap by allowing questions in Hindi and returning answers in the same language.
 
 ##  Demo
-[Live Demo](your_huggingface_link_here) ← will add after deployment
+[Live Demo](https://huggingface.co/spaces/riotMANISH/medical-rag-hindi) ← will add after deployment
 
 ##  How It Works
 Medical PDF → Extract Text → Chunk → Embed (Multilingual Model)
